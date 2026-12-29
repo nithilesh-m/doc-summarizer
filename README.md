@@ -6,9 +6,9 @@ I assumed the input is UTF-8 plain text, mostly in English, and I estimate token
 
 ## How to run
 
-Needs Python 3.9 or newer, with nothing to install.
+Needs Python 3.9 or newer, with nothing to install. These commands are for Mac and Linux. On Windows, use `python` instead of `python3`.
 
 ```
-python document_processor.py explanations.txt
-python -m unittest
+python3 document_processor.py explanations.txt
+python3 -m unittest
 ```
