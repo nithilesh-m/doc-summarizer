@@ -4,7 +4,7 @@ Document processing step for the summarization pipeline (Option A).
 Reads a plain text file, splits it into chunks if it is over 5,000 tokens,
 and returns the chunks along with some metadata.
 
-Usage: python document_processor.py <path to text file>
+Usage: python3 document_processor.py <path to text file>
 """
 
 import json
@@ -141,7 +141,7 @@ def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
     if len(sys.argv) != 2:
-        logger.error("Usage: python document_processor.py <path to text file>")
+        logger.error("Usage: python3 document_processor.py <path to text file>")
         return 1
 
     try:
