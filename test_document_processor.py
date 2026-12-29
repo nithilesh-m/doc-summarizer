@@ -1,4 +1,4 @@
-"""Tests for document_processor. Run with: python -m unittest"""
+"""Tests for document_processor. Run with: python3 -m unittest"""
 
 import tempfile
 import unittest
